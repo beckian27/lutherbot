@@ -1,12 +1,6 @@
 .env
-*.pyc
-__pycache__/
-*.egg-info*
-dist/
-env/
-venv/
-venv3/
-.venv/
-.pytest_cache
-creds.json
-archive.txt
+.venv
+data/
+discord.log
+__pycache__
+.egg-info
